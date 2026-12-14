@@ -11,6 +11,7 @@ title = Mimi AI
 # (str) Package name
 package.name = mimi
 package.domain = com.mimi.ai
+android.sdk_path = /usr/local/lib/android/sdk
 
 ai
 

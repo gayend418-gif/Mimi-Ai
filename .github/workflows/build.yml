@@ -27,6 +27,12 @@ jobs:
       - name: Setup Android SDK
         uses: android-actions/setup-android@v4
 
+      - name: Configure SDK for Buildozer
+        run: |
+          SDKMANAGER="$(find "$ANDROID_HOME/cmdline-tools" -type f -name sdkmanager | head -n 1)"
+          mkdir -p "$ANDROID_HOME/tools/bin"
+          ln -sfn "$SDKMANAGER" "$ANDROID_HOME/tools/bin/sdkmanager"
+
       - name: Install dependencies
         run: |
           sudo apt-get update
