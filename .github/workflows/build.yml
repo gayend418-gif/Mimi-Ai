@@ -27,6 +27,8 @@ jobs:
       - name: Setup Android SDK
         uses: android-actions/setup-android@v4
 
+      - name: Install Android Build Tools
+        run: yes | sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0"
       - name: Configure SDK for Buildozer
         run: |
           SDKMANAGER="$(find "$ANDROID_HOME/cmdline-tools" -type f -name sdkmanager | head -n 1)"

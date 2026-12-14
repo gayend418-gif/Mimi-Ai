@@ -497,3 +497,7 @@ warn_on_root = 1
 #        buildozer --profile demo android debug
 #
 #   Environment variable overrides have priority over profile overrides.
+
+android.api = 35
+android.minapi = 23
+android.skip_update = True
